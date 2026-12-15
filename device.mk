@@ -50,6 +50,8 @@ PRODUCT_DEX_PREOPT_BOOT_IMAGE_PROFILE_LOCATION := frameworks/base/boot/boot-imag
 # Reduce system server verbosity
 PRODUCT_SYSTEM_SERVER_DEBUG_INFO := false
 
+# Enable private keys
+-include vendor/private/keys/keys.mk
 
 # API
 PRODUCT_SHIPPING_API_LEVEL := 31
