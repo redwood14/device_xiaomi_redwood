@@ -14,14 +14,14 @@ endif
 # Inherit from redwood device
 $(call inherit-product, device/xiaomi/redwood/device.mk)
 
-# Inherit some common PixelOS stuff
+# Inherit some common Project shinkai stuff
 $(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
 PRODUCT_BRAND := POCO
 PRODUCT_DEVICE := redwood
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_MODEL := 22101320G
-PRODUCT_NAME := custom_redwood
+PRODUCT_NAME := shinkai_redwood
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
@@ -41,16 +41,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 TARGET_INCLUDES_OEM_App := true
 TARGET_INCLUDES_DolbyVision := true
 
-# PixelOS
+# Project Shinkai
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
-
-# Updater: PixelOS only ships it, with the build type it needs, on official
-# builds. Ours reads the ota branch of this repo, through redwood-patches.
-ifneq ($(IS_OFFICIAL),true)
-PRODUCT_PACKAGES += \
-    Updater
-
-PRODUCT_PRODUCT_PROPERTIES += \
-    net.pixelos.build_type=unofficial
-endif
+SHINKAI_MAINTAINER := OliverSyx
+SHINKAI_MAINTAINER_URL := https://t.me/olversyx
